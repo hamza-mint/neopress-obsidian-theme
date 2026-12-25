@@ -119,9 +119,9 @@
   --inline-code-bg: var(--ga-surface-alt);
   --inline-code-fg: #141414;
 
-  --blockquote-background-color: rgba(239, 236, 227, 0.68);
-  --blockquote-border-color: rgba(255, 90, 54, 0.55);
-  --blockquote-border-thickness: 3px;
+  --blockquote-background-color: #FFFFFF;
+  --blockquote-border-color: var(--ga-accent);
+  --blockquote-border-thickness: 3.5px;
 
   --checkbox-color: var(--ga-secondary);
   --checkbox-color-hover: var(--ga-accent);
@@ -226,9 +226,9 @@
   --checkbox-border-color: var(--ga-border);
   --checkbox-marker-color: #141414;
 
-  --blockquote-background-color: rgba(38, 38, 34, 0.62);
-  --blockquote-border-color: rgba(255, 110, 78, 0.55);
-  --blockquote-border-thickness: 3px;
+  --blockquote-background-color: #1B1B18;
+  --blockquote-border-color: var(--ga-accent);
+  --blockquote-border-thickness: 3.5px;
 
   --tag-background: var(--ga-surface-alt);
   --tag-color: var(--ga-fg);
@@ -451,30 +451,29 @@
    -------------------------------------------------------------------------- */
 .markdown-rendered blockquote {
   background-color: var(--blockquote-background-color);
-  border: none;
-  border-inline-start: 3.5px solid var(--blockquote-border-color);
-  border-start-start-radius: 0;
-  border-end-start-radius: 0;
-  border-start-end-radius: 8px;
-  border-end-end-radius: 8px;
-  box-shadow: none;
-  padding: 0.8rem 1.25rem;
-  margin: 1.15em 0;
+  border: var(--ga-border-w) solid var(--ga-border);
+  border-inline-start: 4px solid var(--ga-accent);
+  border-radius: var(--ga-radius-md);
+  box-shadow: var(--ga-shadow-md);
+  padding: 0.85rem 1.25rem;
+  margin: 1.2em 0;
   color: var(--ga-fg);
   line-height: 1.8;
 }
 
-/* Clean Live Preview blockquotes — generous RTL/LTR padding, no claw corners */
+/* Live Preview blockquotes — crisp white/elevated GitArena card on grid */
 .markdown-source-view.mod-cm6 .HyperMD-quote {
   background-color: var(--blockquote-background-color) !important;
   border: none !important;
-  border-inline-start: 3px solid var(--blockquote-border-color) !important;
+  border-inline-start: 4px solid var(--ga-accent) !important;
+  border-inline-end: var(--ga-border-w) solid var(--ga-border) !important;
   border-radius: 0 !important;
   padding-left: 1.25rem !important;
   padding-right: 1.25rem !important;
-  padding-top: 0.35rem !important;
-  padding-bottom: 0.35rem !important;
+  padding-top: 0.4rem !important;
+  padding-bottom: 0.4rem !important;
   line-height: 1.8 !important;
+  box-shadow: var(--ga-shadow-sm);
 }
 
 .markdown-source-view.mod-cm6 .HyperMD-quote::before {

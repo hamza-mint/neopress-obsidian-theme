@@ -119,6 +119,10 @@
   --inline-code-bg: var(--ga-surface-alt);
   --inline-code-fg: #141414;
 
+  --blockquote-background-color: rgba(239, 236, 227, 0.68);
+  --blockquote-border-color: rgba(255, 90, 54, 0.55);
+  --blockquote-border-thickness: 3px;
+
   --checkbox-color: var(--ga-secondary);
   --checkbox-color-hover: var(--ga-accent);
   --checkbox-border-color: var(--ga-border);
@@ -221,6 +225,10 @@
   --checkbox-color-hover: var(--ga-accent);
   --checkbox-border-color: var(--ga-border);
   --checkbox-marker-color: #141414;
+
+  --blockquote-background-color: rgba(38, 38, 34, 0.62);
+  --blockquote-border-color: rgba(255, 110, 78, 0.55);
+  --blockquote-border-thickness: 3px;
 
   --tag-background: var(--ga-surface-alt);
   --tag-color: var(--ga-fg);
@@ -442,14 +450,25 @@
    8. Blockquotes, Tables, Lists, Checkboxes & Tags
    -------------------------------------------------------------------------- */
 .markdown-rendered blockquote {
-  background-color: var(--ga-surface);
-  border: 1px solid var(--ga-border);
-  border-inline-start: 4px solid var(--ga-accent);
-  border-radius: var(--ga-radius-sm);
+  background-color: var(--blockquote-background-color);
+  border: none;
+  border-inline-start: 3px solid var(--blockquote-border-color);
+  border-radius: 8px;
   box-shadow: none;
-  padding: 0.75rem 1.05rem;
-  margin: 1.15em 0;
+  padding: 0.75rem 1.1rem;
+  margin: 1.1em 0;
   color: var(--ga-fg);
+}
+
+/* Smooth Live Preview blockquotes (overrides harsh flat tint from snippets) */
+.markdown-source-view.mod-cm6 .HyperMD-quote {
+  background-color: var(--blockquote-background-color) !important;
+  border-inline-start: 3px solid var(--blockquote-border-color) !important;
+  border-radius: 6px;
+  padding-inline-start: 0.9rem !important;
+  padding-inline-end: 0.75rem !important;
+  padding-top: 0.2rem;
+  padding-bottom: 0.2rem;
 }
 
 .markdown-rendered table {
@@ -506,10 +525,10 @@
 
 /* Checkboxes */
 input[type="checkbox"] {
-  border: var(--ga-border-w) solid var(--ga-border) !important;
-  border-radius: 3px !important;
+  border: 1.5px solid var(--ga-border-strong) !important;
+  border-radius: 5px !important;
   background-color: var(--ga-surface);
-  transition: transform 0.1s ease, background-color 0.1s ease;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
 }
 
 input[type="checkbox"]:checked {

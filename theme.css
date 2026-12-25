@@ -452,23 +452,37 @@
 .markdown-rendered blockquote {
   background-color: var(--blockquote-background-color);
   border: none;
-  border-inline-start: 3px solid var(--blockquote-border-color);
-  border-radius: 8px;
+  border-inline-start: 3.5px solid var(--blockquote-border-color);
+  border-start-start-radius: 0;
+  border-end-start-radius: 0;
+  border-start-end-radius: 8px;
+  border-end-end-radius: 8px;
   box-shadow: none;
-  padding: 0.75rem 1.1rem;
-  margin: 1.1em 0;
+  padding: 0.8rem 1.25rem;
+  margin: 1.15em 0;
   color: var(--ga-fg);
+  line-height: 1.8;
 }
 
-/* Smooth Live Preview blockquotes (overrides harsh flat tint from snippets) */
+/* Clean Live Preview blockquotes — generous RTL/LTR padding, no claw corners */
 .markdown-source-view.mod-cm6 .HyperMD-quote {
   background-color: var(--blockquote-background-color) !important;
+  border: none !important;
   border-inline-start: 3px solid var(--blockquote-border-color) !important;
-  border-radius: 6px;
-  padding-inline-start: 0.9rem !important;
-  padding-inline-end: 0.75rem !important;
-  padding-top: 0.2rem;
-  padding-bottom: 0.2rem;
+  border-radius: 0 !important;
+  padding-left: 1.25rem !important;
+  padding-right: 1.25rem !important;
+  padding-top: 0.35rem !important;
+  padding-bottom: 0.35rem !important;
+  line-height: 1.8 !important;
+}
+
+.markdown-source-view.mod-cm6 .HyperMD-quote::before {
+  display: none !important;
+}
+
+.markdown-source-view.mod-cm6 .HyperMD-quote .cm-quote {
+  padding-inline: 0.15rem;
 }
 
 .markdown-rendered table {

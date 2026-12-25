@@ -113,11 +113,11 @@
   --nav-item-color-active: var(--ga-fg);
   --nav-item-background-hover: var(--ga-surface-alt);
 
-  --code-background: var(--ga-code-bg);
-  --code-normal: var(--ga-code-fg);
+  --code-background: var(--ga-surface-alt);
+  --code-normal: #141414;
   --code-comment: var(--ga-code-muted);
   --inline-code-bg: var(--ga-surface-alt);
-  --inline-code-fg: var(--ga-fg);
+  --inline-code-fg: #141414;
 
   --checkbox-color: var(--ga-secondary);
   --checkbox-color-hover: var(--ga-accent);
@@ -211,11 +211,11 @@
   --nav-item-color-active: var(--ga-fg);
   --nav-item-background-hover: var(--ga-surface-alt);
 
-  --code-background: var(--ga-code-bg);
-  --code-normal: var(--ga-code-fg);
+  --code-background: #242420;
+  --code-normal: #ECE8DF;
   --code-comment: var(--ga-code-muted);
-  --inline-code-bg: var(--ga-surface-alt);
-  --inline-code-fg: var(--ga-fg);
+  --inline-code-bg: #242420;
+  --inline-code-fg: #ECE8DF;
 
   --checkbox-color: var(--ga-secondary);
   --checkbox-color-hover: var(--ga-accent);
@@ -307,16 +307,17 @@
 /* --------------------------------------------------------------------------
    6. Inline Code & Terminal Code Blocks (RTL/LTR Bidi Isolated)
    -------------------------------------------------------------------------- */
-.markdown-rendered code:not(pre code),
+.markdown-rendered :not(pre) > code,
+.markdown-preview-view :not(pre) > code,
 .cm-s-obsidian span.cm-inline-code {
   font-family: var(--ga-font-mono);
   font-size: 0.87em;
   font-weight: 600;
-  background-color: var(--inline-code-bg);
-  color: var(--inline-code-fg);
+  background-color: var(--inline-code-bg) !important;
+  color: var(--inline-code-fg) !important;
   border: 1px solid var(--ga-border);
   border-radius: var(--ga-radius-sm);
-  padding: 0.1em 0.4em;
+  padding: 0.12em 0.42em;
   direction: ltr;
   unicode-bidi: isolate;
 }

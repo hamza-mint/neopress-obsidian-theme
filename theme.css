@@ -14,9 +14,9 @@
   --ga-font-body: 'Plus Jakarta Sans', 'Cairo', system-ui, -apple-system, sans-serif;
   --ga-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --ga-border-w: 2px;
-  --ga-radius-sm: 3px;
-  --ga-radius-md: 4px;
+  --ga-border-w: 1px;
+  --ga-radius-sm: 6px;
+  --ga-radius-md: 10px;
 
   /* Map into Obsidian typography tokens */
   --font-interface-theme: var(--ga-font-body);
@@ -47,9 +47,10 @@
   --ga-surface: #FFFFFF;
   --ga-surface-alt: #EFECE3;
   --ga-fg: #141414;
-  --ga-muted: #525252;
-  --ga-border: #141414;
-  --ga-shadow-ink: #141414;
+  --ga-muted: #5C5952;
+  --ga-border: rgba(20, 20, 20, 0.14);
+  --ga-border-strong: rgba(20, 20, 20, 0.24);
+  --ga-shadow-ink: rgba(20, 20, 20, 0.08);
 
   --ga-accent: #FF5A36;
   --ga-accent-fg: #141414;
@@ -69,10 +70,10 @@
   --ga-code-fg: #B8E986;
   --ga-code-muted: #9CA3AF;
 
-  --ga-grid-color: rgba(20, 20, 20, 0.065);
-  --ga-shadow-sm: 2px 2px 0px var(--ga-shadow-ink);
-  --ga-shadow-md: 3.5px 3.5px 0px var(--ga-shadow-ink);
-  --ga-shadow-lg: 6px 6px 0px var(--ga-shadow-ink);
+  --ga-grid-color: rgba(20, 20, 20, 0.04);
+  --ga-shadow-sm: 0 1px 3px rgba(20, 20, 20, 0.05);
+  --ga-shadow-md: 0 3px 12px rgba(20, 20, 20, 0.06);
+  --ga-shadow-lg: 0 12px 32px rgba(20, 20, 20, 0.12);
 
   /* Obsidian Core Color Variables */
   --background-primary: var(--ga-bg);
@@ -126,7 +127,7 @@
   --tag-background: var(--ga-surface-alt);
   --tag-color: var(--ga-fg);
   --tag-border-color: var(--ga-border);
-  --tag-border-width: 1.5px;
+  --tag-border-width: 1px;
 
   --graph-line: rgba(20, 20, 20, 0.35);
   --graph-node: var(--ga-fg);
@@ -143,10 +144,11 @@
   --ga-bg: #121210;
   --ga-surface: #1B1B18;
   --ga-surface-alt: #262622;
-  --ga-fg: #F4F1EA;
-  --ga-muted: #A8A49A;
-  --ga-border: #3E3E37;
-  --ga-shadow-ink: #050504;
+  --ga-fg: #ECE8DF;
+  --ga-muted: #9E998E;
+  --ga-border: rgba(244, 241, 234, 0.1);
+  --ga-border-strong: rgba(244, 241, 234, 0.18);
+  --ga-shadow-ink: rgba(0, 0, 0, 0.28);
 
   --ga-accent: #FF6E4E;
   --ga-accent-fg: #141414;
@@ -166,10 +168,10 @@
   --ga-code-fg: #C3F592;
   --ga-code-muted: #8F96A3;
 
-  --ga-grid-color: rgba(244, 241, 234, 0.045);
-  --ga-shadow-sm: 2px 2px 0px var(--ga-shadow-ink);
-  --ga-shadow-md: 3.5px 3.5px 0px var(--ga-shadow-ink);
-  --ga-shadow-lg: 6px 6px 0px var(--ga-shadow-ink);
+  --ga-grid-color: rgba(244, 241, 234, 0.025);
+  --ga-shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.18);
+  --ga-shadow-md: 0 4px 16px rgba(0, 0, 0, 0.24);
+  --ga-shadow-lg: 0 14px 38px rgba(0, 0, 0, 0.42);
 
   /* Obsidian Core Color Variables */
   --background-primary: var(--ga-bg);
@@ -223,7 +225,7 @@
   --tag-background: var(--ga-surface-alt);
   --tag-color: var(--ga-fg);
   --tag-border-color: var(--ga-border);
-  --tag-border-width: 1.5px;
+  --tag-border-width: 1px;
 
   --graph-line: rgba(244, 241, 234, 0.22);
   --graph-node: var(--ga-fg);
@@ -286,12 +288,12 @@
 .markdown-rendered h2::before {
   content: '';
   display: inline-block;
-  width: 12px;
-  height: 12px;
+  width: 9px;
+  height: 9px;
   flex-shrink: 0;
   background-color: var(--ga-accent);
-  border: var(--ga-border-w) solid var(--ga-border);
-  border-radius: 1px;
+  border: none;
+  border-radius: 2px;
 }
 
 .markdown-rendered h3,
@@ -312,9 +314,9 @@
   font-weight: 600;
   background-color: var(--inline-code-bg);
   color: var(--inline-code-fg);
-  border: 1.5px solid var(--ga-border);
+  border: 1px solid var(--ga-border);
   border-radius: var(--ga-radius-sm);
-  padding: 0.1em 0.42em;
+  padding: 0.1em 0.4em;
   direction: ltr;
   unicode-bidi: isolate;
 }
@@ -342,15 +344,15 @@
 }
 
 .markdown-rendered pre .copy-code-button {
-  background-color: var(--ga-surface);
-  color: var(--ga-fg);
-  border: 1.5px solid var(--ga-border);
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ECE8DF;
+  border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: var(--ga-radius-sm);
-  box-shadow: 2px 2px 0px var(--ga-shadow-ink);
+  box-shadow: none;
   font-family: var(--ga-font-mono);
   font-size: 0.72rem;
-  font-weight: 700;
-  padding: 0.2rem 0.5rem;
+  font-weight: 600;
+  padding: 0.22rem 0.55rem;
 }
 
 .markdown-rendered pre .copy-code-button:hover {
@@ -440,10 +442,10 @@
    -------------------------------------------------------------------------- */
 .markdown-rendered blockquote {
   background-color: var(--ga-surface);
-  border: var(--ga-border-w) solid var(--ga-border);
-  border-inline-start: 6px solid var(--ga-accent);
+  border: 1px solid var(--ga-border);
+  border-inline-start: 4px solid var(--ga-accent);
   border-radius: var(--ga-radius-sm);
-  box-shadow: var(--ga-shadow-sm);
+  box-shadow: none;
   padding: 0.75rem 1.05rem;
   margin: 1.15em 0;
   color: var(--ga-fg);
@@ -514,17 +516,17 @@ input[type="checkbox"]:checked {
   border-color: var(--ga-border) !important;
 }
 
-/* Tags as Brutal Badges */
+/* Tags as soft editorial badges */
 a.tag,
 .cm-hashtag {
   font-family: var(--ga-font-mono);
   font-size: 0.78em;
-  font-weight: 700;
+  font-weight: 600;
   background-color: var(--tag-background);
   color: var(--tag-color) !important;
-  border: 1.5px solid var(--tag-border-color);
-  border-radius: var(--ga-radius-sm);
-  padding: 0.1em 0.5em;
+  border: 1px solid var(--tag-border-color);
+  border-radius: 999px;
+  padding: 0.12em 0.55em;
   text-decoration: none !important;
   direction: ltr;
   unicode-bidi: isolate;
@@ -590,14 +592,14 @@ a.tag:hover {
   border-color: var(--ga-border);
 }
 
-/* Active file in File Explorer (GitArena left sidebar style) */
+/* Active file in File Explorer */
 .nav-file-title,
 .nav-folder-title {
-  border: 2px solid transparent;
+  border: 1px solid transparent;
   border-radius: var(--ga-radius-sm);
-  font-weight: 600;
-  margin-bottom: 2px;
-  transition: background-color 0.1s ease, border-color 0.1s ease;
+  font-weight: 500;
+  margin-bottom: 1px;
+  transition: background-color 0.12s ease, border-color 0.12s ease;
 }
 
 .nav-file-title:hover,
@@ -607,70 +609,70 @@ a.tag:hover {
 
 .nav-file-title.is-active {
   background-color: var(--ga-accent-soft) !important;
-  border-color: var(--ga-border) !important;
+  border-color: color-mix(in srgb, var(--ga-accent) 32%, transparent) !important;
   color: var(--ga-fg) !important;
-  font-weight: 800 !important;
-  box-shadow: var(--ga-shadow-sm);
+  font-weight: 700 !important;
+  box-shadow: none;
 }
 
 /* Modals & Command Palette */
 .modal,
 .prompt {
   background-color: var(--ga-surface) !important;
-  border: var(--ga-border-w) solid var(--ga-border) !important;
+  border: 1px solid var(--ga-border-strong) !important;
   border-radius: var(--ga-radius-md) !important;
   box-shadow: var(--ga-shadow-lg) !important;
 }
 
 .prompt-input {
-  border-bottom: var(--ga-border-w) solid var(--ga-border) !important;
+  border-bottom: 1px solid var(--ga-border) !important;
   font-family: var(--ga-font-body);
 }
 
 .suggestion-item.is-selected {
   background-color: var(--ga-accent-soft) !important;
-  border: 1.5px solid var(--ga-border);
+  border: none;
   border-radius: var(--ga-radius-sm);
 }
 
-/* Tactile Brutal Buttons */
+/* Soft Editorial Buttons */
 button:not(.clickable-icon):not(.copy-code-button) {
-  border: var(--ga-border-w) solid var(--ga-border);
+  border: 1px solid var(--ga-border-strong);
   border-radius: var(--ga-radius-sm);
   box-shadow: var(--ga-shadow-sm);
   font-family: var(--ga-font-display);
-  font-weight: 700;
-  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.12s ease;
+  font-weight: 600;
+  transition: background-color 0.14s ease, border-color 0.14s ease, opacity 0.14s ease;
 }
 
 button:not(.clickable-icon):not(.copy-code-button):hover {
-  transform: translate(-1px, -1px);
-  box-shadow: 3px 3px 0px var(--ga-shadow-ink);
+  background-color: var(--ga-surface-alt);
+  border-color: var(--ga-accent);
 }
 
 button:not(.clickable-icon):not(.copy-code-button):active {
-  transform: translate(1.5px, 1.5px);
-  box-shadow: 1px 1px 0px var(--ga-shadow-ink);
+  opacity: 0.88;
 }
 
 button.mod-cta {
   background-color: var(--ga-accent) !important;
   color: var(--ga-accent-fg) !important;
+  border-color: transparent !important;
 }
 
-/* Inputs & Textareas */
-input[type="text"],
+/* Inputs & Textareas (excluding borderless Properties inputs) */
+input[type="text"]:not(.metadata-property-key-input),
 input[type="search"],
 input[type="email"],
 textarea,
 select {
-  border: var(--ga-border-w) solid var(--ga-border);
+  border: 1px solid var(--ga-border);
   border-radius: var(--ga-radius-sm);
   background-color: var(--background-modifier-form-field);
   color: var(--ga-fg);
 }
 
-input:focus,
+input:not(.metadata-property-key-input):focus,
 textarea:focus,
 select:focus {
   border-color: var(--ga-accent);
@@ -705,21 +707,68 @@ select:focus {
   background: var(--ga-accent);
 }
 
-/* Properties / Frontmatter pills */
+/* Properties / Frontmatter — calm, airy, no boxed keys */
 .metadata-container {
   background-color: var(--ga-surface);
-  border: var(--ga-border-w) solid var(--ga-border);
+  border: 1px solid var(--ga-border);
   border-radius: var(--ga-radius-md);
-  box-shadow: var(--ga-shadow-sm);
-  padding: 0.65rem 0.85rem;
+  box-shadow: none;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.25em;
+}
+
+.metadata-properties-heading {
+  font-family: var(--ga-font-display);
+  font-weight: 700;
+  color: var(--ga-muted);
+  margin-bottom: 0.45rem;
+}
+
+.metadata-property {
+  border-radius: var(--ga-radius-sm);
+  padding: 2px 4px;
+}
+
+.metadata-property:hover {
+  background-color: color-mix(in srgb, var(--ga-surface-alt) 60%, transparent);
+}
+
+.metadata-property-key-input,
+.metadata-property-value input[type="text"],
+.metadata-property-value input[type="number"],
+.metadata-property-value textarea {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: var(--ga-radius-sm);
+  color: var(--ga-fg);
+}
+
+.metadata-property-key-input {
+  color: var(--ga-muted) !important;
+  font-weight: 600;
+}
+
+.metadata-property-key-input:focus,
+.metadata-property-value input:focus {
+  background-color: var(--ga-surface-alt) !important;
+  box-shadow: none !important;
 }
 
 .multi-select-pill {
-  border: 1.5px solid var(--ga-border);
-  border-radius: var(--ga-radius-sm);
+  border: 1px solid var(--ga-border);
+  border-radius: 6px;
   background-color: var(--ga-surface-alt);
+  color: var(--ga-fg);
   font-family: var(--ga-font-mono);
-  font-weight: 700;
+  font-size: 0.8em;
+  font-weight: 600;
+  padding: 2px 6px;
+}
+
+.multi-select-pill:hover {
+  border-color: var(--ga-accent);
+  background-color: var(--ga-accent-soft);
 }
 
 /* Canvas Nodes */

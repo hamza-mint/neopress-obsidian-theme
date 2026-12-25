@@ -14,9 +14,9 @@
   --ga-font-body: 'Plus Jakarta Sans', 'Cairo', system-ui, -apple-system, sans-serif;
   --ga-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --ga-border-w: 1px;
-  --ga-radius-sm: 6px;
-  --ga-radius-md: 10px;
+  --ga-border-w: 1.5px;
+  --ga-radius-sm: 4px;
+  --ga-radius-md: 6px;
 
   /* Map into Obsidian typography tokens */
   --font-interface-theme: var(--ga-font-body);
@@ -47,10 +47,10 @@
   --ga-surface: #FFFFFF;
   --ga-surface-alt: #EFECE3;
   --ga-fg: #141414;
-  --ga-muted: #5C5952;
-  --ga-border: rgba(20, 20, 20, 0.14);
-  --ga-border-strong: rgba(20, 20, 20, 0.24);
-  --ga-shadow-ink: rgba(20, 20, 20, 0.08);
+  --ga-muted: #525252;
+  --ga-border: #141414;
+  --ga-border-strong: #141414;
+  --ga-shadow-ink: #141414;
 
   --ga-accent: #FF5A36;
   --ga-accent-fg: #141414;
@@ -70,10 +70,10 @@
   --ga-code-fg: #B8E986;
   --ga-code-muted: #9CA3AF;
 
-  --ga-grid-color: rgba(20, 20, 20, 0.04);
-  --ga-shadow-sm: 0 1px 3px rgba(20, 20, 20, 0.05);
-  --ga-shadow-md: 0 3px 12px rgba(20, 20, 20, 0.06);
-  --ga-shadow-lg: 0 12px 32px rgba(20, 20, 20, 0.12);
+  --ga-grid-color: rgba(20, 20, 20, 0.045);
+  --ga-shadow-sm: 2px 2px 0px var(--ga-shadow-ink);
+  --ga-shadow-md: 3px 3px 0px var(--ga-shadow-ink);
+  --ga-shadow-lg: 4.5px 4.5px 0px var(--ga-shadow-ink);
 
   /* Obsidian Core Color Variables */
   --background-primary: var(--ga-bg);
@@ -149,10 +149,10 @@
   --ga-surface: #1B1B18;
   --ga-surface-alt: #262622;
   --ga-fg: #ECE8DF;
-  --ga-muted: #9E998E;
-  --ga-border: rgba(244, 241, 234, 0.1);
-  --ga-border-strong: rgba(244, 241, 234, 0.18);
-  --ga-shadow-ink: rgba(0, 0, 0, 0.28);
+  --ga-muted: #A39E93;
+  --ga-border: #3A3A34;
+  --ga-border-strong: #4F4F46;
+  --ga-shadow-ink: #080807;
 
   --ga-accent: #FF6E4E;
   --ga-accent-fg: #141414;
@@ -172,10 +172,10 @@
   --ga-code-fg: #C3F592;
   --ga-code-muted: #8F96A3;
 
-  --ga-grid-color: rgba(244, 241, 234, 0.025);
-  --ga-shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.18);
-  --ga-shadow-md: 0 4px 16px rgba(0, 0, 0, 0.24);
-  --ga-shadow-lg: 0 14px 38px rgba(0, 0, 0, 0.42);
+  --ga-grid-color: rgba(244, 241, 234, 0.028);
+  --ga-shadow-sm: 2px 2px 0px var(--ga-shadow-ink);
+  --ga-shadow-md: 3px 3px 0px var(--ga-shadow-ink);
+  --ga-shadow-lg: 4.5px 4.5px 0px var(--ga-shadow-ink);
 
   /* Obsidian Core Color Variables */
   --background-primary: var(--ga-bg);
@@ -741,14 +741,14 @@ select:focus {
   background: var(--ga-accent);
 }
 
-/* Properties / Frontmatter — calm, airy, no boxed keys */
+/* Properties / Frontmatter — crisp GitArena card with clean inner rows */
 .metadata-container {
   background-color: var(--ga-surface);
-  border: 1px solid var(--ga-border);
+  border: var(--ga-border-w) solid var(--ga-border);
   border-radius: var(--ga-radius-md);
-  box-shadow: none;
+  box-shadow: var(--ga-shadow-md);
   padding: 0.75rem 1rem;
-  margin-bottom: 1.25em;
+  margin-bottom: 1.35em;
 }
 
 .metadata-properties-heading {

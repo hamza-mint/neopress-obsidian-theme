@@ -315,14 +315,14 @@
 /* --------------------------------------------------------------------------
    6. Inline Code & Terminal Code Blocks (RTL/LTR Bidi Isolated)
    -------------------------------------------------------------------------- */
-.markdown-rendered :not(pre) > code,
-.markdown-preview-view :not(pre) > code,
-.cm-s-obsidian span.cm-inline-code {
+body .markdown-rendered :not(pre) > code,
+body .markdown-preview-view :not(pre) > code,
+body .cm-s-obsidian span.cm-inline-code {
   font-family: var(--ga-font-mono);
   font-size: 0.87em;
   font-weight: 600;
-  background-color: var(--inline-code-bg) !important;
-  color: var(--inline-code-fg) !important;
+  background-color: var(--inline-code-bg);
+  color: var(--inline-code-fg);
   border: 1px solid var(--ga-border);
   border-radius: var(--ga-radius-sm);
   padding: 0.12em 0.42em;
@@ -330,23 +330,23 @@
   unicode-bidi: isolate;
 }
 
-.markdown-rendered pre {
-  background-color: var(--ga-code-bg) !important;
-  color: var(--ga-code-fg) !important;
+body .markdown-rendered pre {
+  background-color: var(--ga-code-bg);
+  color: var(--ga-code-fg);
   border: var(--ga-border-w) solid var(--ga-border);
   border-radius: var(--ga-radius-md);
   box-shadow: var(--ga-shadow-md);
-  padding: 1rem 1.15rem !important;
+  padding: 1rem 1.15rem;
   direction: ltr;
   text-align: left;
   overflow-x: auto;
 }
 
-.markdown-rendered pre code {
-  background: transparent !important;
-  color: var(--ga-code-fg) !important;
-  border: none !important;
-  padding: 0 !important;
+body .markdown-rendered pre code {
+  background: transparent;
+  color: var(--ga-code-fg);
+  border: none;
+  padding: 0;
   font-family: var(--ga-font-mono);
   font-size: 0.88em;
   line-height: 1.6;
@@ -370,10 +370,10 @@
 }
 
 /* Live Preview code block lines */
-.HyperMD-codeblock {
-  font-family: var(--ga-font-mono) !important;
-  background-color: var(--ga-code-bg) !important;
-  color: var(--ga-code-fg) !important;
+body .HyperMD-codeblock {
+  font-family: var(--ga-font-mono);
+  background-color: var(--ga-code-bg);
+  color: var(--ga-code-fg);
   direction: ltr;
 }
 
@@ -462,22 +462,22 @@
 }
 
 /* Live Preview blockquotes — crisp white/elevated GitArena card on grid */
-.markdown-source-view.mod-cm6 .HyperMD-quote {
-  background-color: var(--blockquote-background-color) !important;
-  border: none !important;
-  border-inline-start: 4px solid var(--ga-accent) !important;
-  border-inline-end: var(--ga-border-w) solid var(--ga-border) !important;
-  border-radius: 0 !important;
-  padding-left: 1.25rem !important;
-  padding-right: 1.25rem !important;
-  padding-top: 0.4rem !important;
-  padding-bottom: 0.4rem !important;
-  line-height: 1.8 !important;
+body .markdown-source-view.mod-cm6 .HyperMD-quote {
+  background-color: var(--blockquote-background-color);
+  border: none;
+  border-inline-start: 4px solid var(--ga-accent);
+  border-inline-end: var(--ga-border-w) solid var(--ga-border);
+  border-radius: 0;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+  padding-top: 0.4rem;
+  padding-bottom: 0.4rem;
+  line-height: 1.8;
   box-shadow: var(--ga-shadow-sm);
 }
 
-.markdown-source-view.mod-cm6 .HyperMD-quote::before {
-  display: none !important;
+body .markdown-source-view.mod-cm6 .HyperMD-quote::before {
+  display: none;
 }
 
 .markdown-source-view.mod-cm6 .HyperMD-quote .cm-quote {
@@ -538,15 +538,15 @@
 
 /* Checkboxes */
 input[type="checkbox"] {
-  border: 1.5px solid var(--ga-border-strong) !important;
-  border-radius: 5px !important;
+  border: 1.5px solid var(--ga-border-strong);
+  border-radius: 5px;
   background-color: var(--ga-surface);
   transition: background-color 0.14s ease, border-color 0.14s ease;
 }
 
 input[type="checkbox"]:checked {
-  background-color: var(--ga-secondary) !important;
-  border-color: var(--ga-border) !important;
+  background-color: var(--ga-secondary);
+  border-color: var(--ga-border);
 }
 
 /* Tags as soft editorial badges */
@@ -556,11 +556,11 @@ a.tag,
   font-size: 0.78em;
   font-weight: 600;
   background-color: var(--tag-background);
-  color: var(--tag-color) !important;
+  color: var(--tag-color);
   border: 1px solid var(--tag-border-color);
   border-radius: 999px;
   padding: 0.12em 0.55em;
-  text-decoration: none !important;
+  text-decoration: none;
   direction: ltr;
   unicode-bidi: isolate;
 }
@@ -574,9 +574,8 @@ a.tag:hover {
 .markdown-rendered a.external-link {
   color: var(--text-accent);
   font-weight: 600;
-  text-decoration: underline;
-  text-decoration-thickness: 1.8px;
-  text-underline-offset: 3px;
+  text-decoration: none;
+  border-bottom: 1.5px solid currentColor;
 }
 
 .markdown-rendered a.internal-link:hover,
@@ -608,8 +607,8 @@ a.tag:hover {
 }
 
 .workspace-tab-header.is-active {
-  background-color: var(--ga-bg) !important;
-  border-top: 3px solid var(--ga-accent) !important;
+  background-color: var(--ga-bg);
+  border-top: 3px solid var(--ga-accent);
   border-inline-start: var(--ga-border-w) solid var(--ga-border);
   border-inline-end: var(--ga-border-w) solid var(--ga-border);
   border-radius: var(--ga-radius-sm) var(--ga-radius-sm) 0 0;
@@ -640,30 +639,30 @@ a.tag:hover {
   background-color: var(--ga-surface-alt);
 }
 
-.nav-file-title.is-active {
-  background-color: var(--ga-accent-soft) !important;
-  border-color: color-mix(in srgb, var(--ga-accent) 32%, transparent) !important;
-  color: var(--ga-fg) !important;
-  font-weight: 700 !important;
+body .nav-file-title.is-active {
+  background-color: var(--ga-accent-soft);
+  border-color: color-mix(in srgb, var(--ga-accent) 32%, transparent);
+  color: var(--ga-fg);
+  font-weight: 700;
   box-shadow: none;
 }
 
 /* Modals & Command Palette */
 .modal,
 .prompt {
-  background-color: var(--ga-surface) !important;
-  border: 1px solid var(--ga-border-strong) !important;
-  border-radius: var(--ga-radius-md) !important;
-  box-shadow: var(--ga-shadow-lg) !important;
+  background-color: var(--ga-surface);
+  border: 1px solid var(--ga-border-strong);
+  border-radius: var(--ga-radius-md);
+  box-shadow: var(--ga-shadow-lg);
 }
 
 .prompt-input {
-  border-bottom: 1px solid var(--ga-border) !important;
+  border-bottom: 1px solid var(--ga-border);
   font-family: var(--ga-font-body);
 }
 
 .suggestion-item.is-selected {
-  background-color: var(--ga-accent-soft) !important;
+  background-color: var(--ga-accent-soft);
   border: none;
   border-radius: var(--ga-radius-sm);
 }
@@ -688,9 +687,9 @@ button:not(.clickable-icon):not(.copy-code-button):active {
 }
 
 button.mod-cta {
-  background-color: var(--ga-accent) !important;
-  color: var(--ga-accent-fg) !important;
-  border-color: transparent !important;
+  background-color: var(--ga-accent);
+  color: var(--ga-accent-fg);
+  border-color: transparent;
 }
 
 /* Inputs & Textareas (excluding borderless Properties inputs) */
@@ -766,26 +765,26 @@ select:focus {
   background-color: color-mix(in srgb, var(--ga-surface-alt) 60%, transparent);
 }
 
-.metadata-property-key-input,
-.metadata-property-value input[type="text"],
-.metadata-property-value input[type="number"],
-.metadata-property-value textarea {
-  background-color: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
+body .metadata-property-key-input,
+body .metadata-property-value input[type="text"],
+body .metadata-property-value input[type="number"],
+body .metadata-property-value textarea {
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
   border-radius: var(--ga-radius-sm);
   color: var(--ga-fg);
 }
 
 .metadata-property-key-input {
-  color: var(--ga-muted) !important;
+  color: var(--ga-muted);
   font-weight: 600;
 }
 
 .metadata-property-key-input:focus,
 .metadata-property-value input:focus {
-  background-color: var(--ga-surface-alt) !important;
-  box-shadow: none !important;
+  background-color: var(--ga-surface-alt);
+  box-shadow: none;
 }
 
 .multi-select-pill {
@@ -806,9 +805,9 @@ select:focus {
 
 /* Canvas Nodes */
 .canvas-node-container {
-  border: var(--ga-border-w) solid var(--ga-border) !important;
-  border-radius: var(--ga-radius-md) !important;
-  box-shadow: var(--ga-shadow-md) !important;
+  border: var(--ga-border-w) solid var(--ga-border);
+  border-radius: var(--ga-radius-md);
+  box-shadow: var(--ga-shadow-md);
 }
 
 /* --------------------------------------------------------------------------
@@ -867,7 +866,7 @@ select:focus {
 /* Phone reading comfort */
 .is-phone .markdown-preview-view,
 .is-phone .markdown-source-view.mod-cm6 .cm-content {
-  padding-inline: 14px !important;
+  padding-inline: 14px;
 }
 
 .is-phone .markdown-rendered h1 {
@@ -878,8 +877,8 @@ select:focus {
   font-size: 1.3em;
 }
 
-.is-phone .markdown-rendered pre {
-  padding: 0.8rem 0.9rem !important;
+.is-phone body .markdown-rendered pre {
+  padding: 0.8rem 0.9rem;
   font-size: 0.82em;
   box-shadow: var(--ga-shadow-sm);
   overflow-x: auto;
@@ -894,9 +893,9 @@ select:focus {
 }
 
 .is-phone .markdown-rendered blockquote,
-.is-phone .markdown-source-view.mod-cm6 .HyperMD-quote {
-  padding-left: 0.95rem !important;
-  padding-right: 0.95rem !important;
+.is-phone body .markdown-source-view.mod-cm6 .HyperMD-quote {
+  padding-left: 0.95rem;
+  padding-right: 0.95rem;
   box-shadow: var(--ga-shadow-sm);
 }
 
@@ -925,21 +924,21 @@ select:focus {
 
 .is-mobile .modal,
 .is-mobile .prompt {
-  border-radius: 12px 12px 0 0 !important;
+  border-radius: 12px 12px 0 0;
 }
 
 /* Print / PDF Export */
 @media print {
   .markdown-preview-view {
-    background: #FFFFFF !important;
-    background-image: none !important;
-    color: #000000 !important;
+    background: #FFFFFF;
+    background-image: none;
+    color: #000000;
   }
   .callout,
   .markdown-rendered pre,
   .markdown-rendered table,
   .markdown-rendered blockquote {
-    box-shadow: none !important;
-    break-inside: avoid;
+    box-shadow: none;
+    page-break-inside: avoid;
   }
 }

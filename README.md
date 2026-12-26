@@ -1,25 +1,25 @@
-# GitArena Editorial
+# NeoPress
 
-A calm, eye-friendly Obsidian theme inspired by [GitArena](https://github.com/KamalAboueidd/GitArena). Supports both **Light Mode** and **Dark Mode**, with clean Arabic/English (RTL/LTR) handling.
+A clean Neo-Brutalist Editorial Obsidian theme with crisp ink borders, subtle offset shadows, and balanced contrast in both **Light Mode** and **Dark Mode**.
 
 ## Screenshots
 
 ### Light Mode
-![GitArena Editorial Light Mode](./screenshots/light-mode.png)
+![NeoPress Light Mode](./screenshots/light-mode.png)
 
 ### Dark Mode
-![GitArena Editorial Dark Mode](./screenshots/dark-mode.png)
+![NeoPress Dark Mode](./screenshots/dark-mode.png)
 
 ## Features
 
 - **Light & Dark Mode** — Warm cream (`#F5F2EB`) in light mode, warm obsidian (`#121210`) in dark mode, with solar coral accents (`#FF5A36` / `#FF6E4E`).
-- **Soft Borders & Gentle Depth** — Thin `1px` borders and subtle shadows made for long reading sessions.
-- **Clean Properties Panel** — Airy frontmatter layout with no heavy boxes around property keys.
-- **Readable Code** — High-contrast inline code in both light and dark modes, plus dark terminal-style code blocks.
-- **Subtle Swiss Grid** — Light background grid across Reading and Live Preview views.
+- **Crisp Borders & Subtle Depth** — Thin `1.5px` ink outlines with gentle solid offset shadows on cards, tables, code blocks, and callouts.
+- **Clean Properties Panel** — Bordered container with clean, unboxed property keys inside.
+- **Readable Code** — High-contrast inline code in both modes, plus dark terminal-style code blocks.
+- **Subtle Swiss Grid** — Light editorial grid across Reading and Live Preview views.
 - **Signature Headings** — Underlined `H1` titles and a small coral square marker before `H2` headings.
-- **RTL / LTR Friendly** — Keeps inline commands and code blocks `dir="ltr"` inside Arabic notes.
-- **Complete UI Coverage** — Callouts, tables, tags, checkboxes, blockquotes, tabs, file explorer, modals, graph view, canvas, and print/PDF export.
+- **RTL / LTR Friendly** — Keeps inline commands and code blocks `dir="ltr"` inside Arabic and mixed-direction notes.
+- **Complete UI Coverage** — Callouts, blockquotes, tables, tags, checkboxes, tabs, file explorer, modals, graph view, canvas, and print/PDF export.
 - **Fonts** — `Manrope`, `Plus Jakarta Sans`, `Cairo` (Arabic), and `JetBrains Mono`, with system fallbacks offline.
 
 ## Installation
@@ -28,19 +28,19 @@ A calm, eye-friendly Obsidian theme inspired by [GitArena](https://github.com/Ka
 1. Download `manifest.json` and `theme.css` from this repository (or click **Code → Download ZIP**).
 2. Copy both files into:
    ```text
-   <YourVault>/.obsidian/themes/GitArena Editorial/
+   <YourVault>/.obsidian/themes/NeoPress/
    ```
    *(Create the folder if it does not exist.)*
-3. Open Obsidian and go to **Settings → Appearance → Themes → GitArena Editorial**.
+3. Open Obsidian and go to **Settings → Appearance → Themes → NeoPress**.
 
 ### Option 2 — Git Clone
 ```bash
 cd "<YourVault>/.obsidian/themes"
-git clone https://github.com/hamza-mint/gitarena-obsidian-theme.git "GitArena Editorial"
+git clone https://github.com/hamza-mint/neopress-obsidian-theme.git "NeoPress"
 ```
 
-Then select **GitArena Editorial** under **Settings → Appearance → Themes**.
+Then select **NeoPress** under **Settings → Appearance → Themes**.
 
 ## License
 
-MIT — inspired by [GitArena / GitCamp](https://github.com/KamalAboueidd/GitArena).
+MIT

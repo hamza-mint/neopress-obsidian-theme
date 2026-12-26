@@ -10,6 +10,13 @@ A clean Neo-Brutalist Editorial Obsidian theme with crisp ink borders, subtle of
 ### Dark Mode
 ![NeoPress Dark Mode](./screenshots/dark-mode.png)
 
+### Mobile (Light & Dark)
+<p align="center">
+  <img src="./screenshots/mobile-light.png" alt="NeoPress Mobile Light Mode" width="46%" />
+  &nbsp;&nbsp;
+  <img src="./screenshots/mobile-dark.png" alt="NeoPress Mobile Dark Mode" width="46%" />
+</p>
+
 ## Features
 
 - **Light & Dark Mode** — Warm cream (`#F5F2EB`) in light mode, warm obsidian (`#121210`) in dark mode, with solar coral accents (`#FF5A36` / `#FF6E4E`).

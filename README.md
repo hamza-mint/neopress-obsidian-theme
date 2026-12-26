@@ -20,6 +20,7 @@ A clean Neo-Brutalist Editorial Obsidian theme with crisp ink borders, subtle of
 - **Signature Headings** — Underlined `H1` titles and a small coral square marker before `H2` headings.
 - **RTL / LTR Friendly** — Keeps inline commands and code blocks `dir="ltr"` inside Arabic and mixed-direction notes.
 - **Complete UI Coverage** — Callouts, blockquotes, tables, tags, checkboxes, tabs, file explorer, modals, graph view, canvas, and print/PDF export.
+- **Mobile & Tablet Ready** — Styled mobile navbar, toolbar, slide-out drawer, touch-friendly targets, and overflow-safe tables/code blocks on iOS and Android.
 - **Fonts** — `Manrope`, `Plus Jakarta Sans`, `Cairo` (Arabic), and `JetBrains Mono`, with system fallbacks offline.
 
 ## Installation
